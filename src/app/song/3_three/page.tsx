@@ -137,89 +137,71 @@ export default function SongThree() {
 
         <div className="content-section" style={{ marginBottom: "50px" }}>
           <VideoPlayer
-            videoId="hy9dsFOvPUE"
+            videoId="dEQPyS5iXIM"
             title={
               <>
-                <span className="badge">BBS 인터뷰</span>
-                <span>
-                  이화영 위증 판결 부정하는 민주당, 진실이 불편하면 판결도
-                  부정하나?
-                </span>
+                <span className="badge">광역버스</span>
+                <span>부발과 잠실을 잇는 새로운 광역버스 길이 열립니다!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="4t2IQ1LRin8"
+            videoId="YNzcIU_TImE"
             title={
               <>
-                <span className="badge">정치시그널</span>
-                <span>
-                  정부의 사법파괴와 민생파탄 저지를 위해서라도 대통합 필요!
-                </span>
+                <span className="badge">교통</span>
+                <span>지난 10년간 이천에는 IC가 몇 개나 늘었을까요?</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="wBscQaOj7Jw"
-            title={
-              <>
-                <span className="badge">정치시그널</span>
-                <span>장동혁 사퇴 촉구, 송석준의 속마음은?</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="CBZz4XltHdQ"
-            title={
-              <>
-                <span className="badge">인터뷰</span>
-                <span>선거 졌는데 성찰과 반성 대신 기강 확립?</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="NC9KM46LyWY"
-            title={
-              <>
-                <span className="badge">인터뷰</span>
-                <span>변화와 혁신으로 거듭나기 위한 결단이 필요한 때</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="xDOoZKlirfg"
-            title={
-              <>
-                <span className="badge">인터뷰</span>
-                <span>선관위 난맥상, 국정조사로 바로 잡는 것이 우선!</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="IUXwQXldy-Y"
-            title={
-              <>
-                <span className="badge">인터뷰</span>
-                <span>경제파탄·선거부실 등 이제는 정부심판의 시간</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="AceNruvXOwg"
+            videoId="Pg6ptjKWGqI"
             title={
               <>
                 <span className="badge">반도체</span>
-                <span>
-                  반도체는 정치가 아니라 산업입니다. 경기도 반도체 끝까지
-                  사수하겠습니다!
-                </span>
+                <span>SK하이닉스 본사는 어디에 있을까요?</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="Qi7s9LNcbdY"
+            title={
+              <>
+                <span className="badge">광역버스</span>
+                <span>3303번 타봤습니다!</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="j3-APG13nyI"
+            title={
+              <>
+                <span className="badge">이천가볼만한곳</span>
+                <span>여름이 피어나는 곳, 설성면 성호호수 연꽃단지</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="XvNMp4ftl0c"
+            title={
+              <>
+                <span className="badge">지역행사</span>
+                <span>여름철 최고의 보양식은 뭘까요?</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="JZ2KPdZT8eY"
+            title={
+              <>
+                <span className="badge">고향집</span>
+                <span>참외 서리하고 왔습니다</span>
               </>
             }
           />
