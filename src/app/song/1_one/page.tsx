@@ -62,7 +62,7 @@ export default function SongOne() {
               </div>
               <div className="list-item">
                 <span className="tag-current">현</span>
-                <div className="text">국회 법제사법위원회 위원</div>
+                <div className="text">국회 외교통일위원장</div>
               </div>
               <div className="list-item">
                 <span className="tag-current">현</span>
@@ -103,6 +103,10 @@ export default function SongOne() {
                   margin: "0",
                 }}
               />
+              <div className="list-item">
+                <span className="tag-past">전</span>
+                <div className="text">국회 법제사법위원회 위원</div>
+              </div>
               <div className="list-item">
                 <span className="tag-past">전</span>
                 <div className="text">국민의힘 중앙위원회 의장</div>
