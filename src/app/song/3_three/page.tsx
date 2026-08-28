@@ -137,71 +137,119 @@ export default function SongThree() {
 
         <div className="content-section" style={{ marginBottom: "50px" }}>
           <VideoPlayer
-            videoId="dEQPyS5iXIM"
+            videoId="vmxBJB7ihqY"
             title={
               <>
-                <span className="badge">광역버스</span>
-                <span>부발과 잠실을 잇는 새로운 광역버스 길이 열립니다!</span>
+                <span className="badge">주거</span>
+                <span>폐버스 아닌 진짜 집, 장호원 LH 임대아파트</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="YNzcIU_TImE"
+            videoId="77zUH05H-Wo"
             title={
               <>
-                <span className="badge">교통</span>
-                <span>지난 10년간 이천에는 IC가 몇 개나 늘었을까요?</span>
+                <span className="badge">교통현안</span>
+                <span>국지도 70호선(백사~흥천) 공사 발주로 공사 가시화</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="Pg6ptjKWGqI"
+            videoId="avwDDCAFNjM"
             title={
               <>
-                <span className="badge">반도체</span>
-                <span>SK하이닉스 본사는 어디에 있을까요?</span>
+                <span className="badge">법안발의</span>
+                <span>벼랑 끝 소상공인, 국가가 도와야!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="Qi7s9LNcbdY"
+            videoId="veGzf_weC_k"
             title={
               <>
-                <span className="badge">광역버스</span>
-                <span>3303번 타봤습니다!</span>
+                <span className="badge">외통위</span>
+                <span>후반기 국회 외교통일위원회 첫 회의를 열었습니다!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="j3-APG13nyI"
+            videoId="7EOJlO70Wro"
             title={
               <>
-                <span className="badge">이천가볼만한곳</span>
-                <span>여름이 피어나는 곳, 설성면 성호호수 연꽃단지</span>
+                <span className="badge">외통위</span>
+                <span>
+                  당사자들도 반대하는 용어 교체? '북향민' 강요가 곧 차별
+                </span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="XvNMp4ftl0c"
+            videoId="r65yqu8Kbj4"
             title={
               <>
-                <span className="badge">지역행사</span>
-                <span>여름철 최고의 보양식은 뭘까요?</span>
+                <span className="badge">국회초청</span>
+                <span>
+                  국민의힘 이천시당협 부위원장단 국회 초청 간담회 진행했습니다!
+                </span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="JZ2KPdZT8eY"
+            videoId="alBQToSOkG0"
             title={
               <>
-                <span className="badge">고향집</span>
-                <span>참외 서리하고 왔습니다</span>
+                <span className="badge">외통위</span>
+                <span>
+                  한반도 평화의 페이스 메이커? 대책 없는 트러블 메이커!
+                </span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="xV5wUPgt_Rs"
+            title={
+              <>
+                <span className="badge">이천시당협</span>
+                <span>국민의힘 이천당협 전열 재정비 완료, 민생 속으로!</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="ESvD3X8wuSc"
+            title={
+              <>
+                <span className="badge">외통위</span>
+                <span>역할 바꿔 재회</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="mwyD2YomHUU"
+            title={
+              <>
+                <span className="badge">송석준의 계획</span>
+                <span>보여줄게 완전히 달라진 나</span>
+              </>
+            }
+          />
+
+          <VideoPlayer
+            videoId="kLh8D3N_PuQ"
+            title={
+              <>
+                <span className="badge">국토인프라</span>
+                <span>
+                  국가 인프라 안전과 미래경쟁력, 꼼꼼하게 담아오겠습니다!
+                </span>
               </>
             }
           />

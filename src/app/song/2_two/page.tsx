@@ -12,79 +12,135 @@ export default function SongTwo() {
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/2 햇사레복숭아 출하협의회 축사</span>
+              <span>08/15 제81주년 광복절 기념행사</span>
             </div>
-            <img src="/song/assets/0702.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_01.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/3 제13회 성호호수 연꽃축제</span>
+              <span>08/16 구연영 의사 순국 119주년 기념 추모행사</span>
             </div>
-            <img src="/song/assets/0703.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_02.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/8 중부일보 1만호 및 창간 35주년 기념식</span>
+              <span>08/24 국지도 70호선 현장점검</span>
             </div>
-            <img src="/song/assets/0708-1.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_03.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/8 아시아경제 인터뷰</span>
+              <span>08/12 장호원 LH임대아파트 현장방문</span>
             </div>
-            <img src="/song/assets/0708-2.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_04.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/10 JTBC 뉴스 장르만 인터뷰</span>
+              <span>08/14 이천시 부위원장단 국회 방문</span>
             </div>
-            <img src="/song/assets/0710.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_05.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/12 성호저수지 둘레길 걷기</span>
+              <span>08/20 송사모 국회 방문</span>
             </div>
-            <img src="/song/assets/0712.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_06.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/13 광역버스 3303번 안전운행 기원행사</span>
+              <span>08/18 국민의힘 이천시당협 임명장 수여식</span>
             </div>
-            <img src="/song/assets/0713.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_07.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/15 KBS 사사건건 인터뷰</span>
+              <span>08/13 주한일본 대사 접견</span>
             </div>
-            <img src="/song/assets/0715.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_08.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/16 뉴스핌 인터뷰</span>
+              <span>08/13 주한호주 대사 접견</span>
             </div>
-            <img src="/song/assets/0716.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_09.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/21 매일경제 인터뷰</span>
+              <span>08/18 주한아제르바이잔 대사 접견</span>
             </div>
-            <img src="/song/assets/0721.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_10.webp" width="100%" loading="lazy" />
           </div>
 
           <div className="activity-card">
             <div className="activity-title">
-              <span>7/23 외교통일위원장 당선 인사</span>
+              <span>08/21 주한태국 대사 접견</span>
             </div>
-            <img src="/song/assets/0723.webp" width="100%" loading="lazy" />
+            <img src="/song/assets/2608_11.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/26 주한에콰도르 대사 접견</span>
+            </div>
+            <img src="/song/assets/2608_12.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/26 주한호주 대사 접견</span>
+            </div>
+            <img src="/song/assets/2608_13.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/27 노르웨이 외교국방위원회 대표단 접견</span>
+            </div>
+            <img src="/song/assets/2608_14.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/11 외교통일위원회 전체회의</span>
+            </div>
+            <img src="/song/assets/2608_15.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/19 외교통일위원회 전체회의</span>
+            </div>
+            <img src="/song/assets/2608_16.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/03-10 호주-뉴질랜드 인프라정책 조사 방문</span>
+            </div>
+            <img src="/song/assets/2608_17.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/24 한중지도자포럼</span>
+            </div>
+            <img src="/song/assets/2608_18.webp" width="100%" loading="lazy" />
+          </div>
+
+          <div className="activity-card">
+            <div className="activity-title">
+              <span>08/26 국회의원축구연맹 축구대회</span>
+            </div>
+            <img src="/song/assets/2608_19.webp" width="100%" loading="lazy" />
           </div>
           {/*
           <img
@@ -155,183 +211,183 @@ export default function SongTwo() {
           </p>
           <div className="news-list" style={{ marginBottom: "50px" }}>
             <a
-              href="https://n.news.naver.com/mnews/article/001/0016211542?sid=100"
+              href="https://www.kmaeil.com/news/articleView.html?idxno=649449"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 외통위원장···‘통일포럼’ 이끈 수도권 3선 (2026.07.23.
+                  이천시 송석준 의원, 국지도 70호선 이천‧백사~여주‧흥천 확장공사
+                  착공 가시화 (2026.08.25. 보도)
+                </span>
+              </div>
+            </a>
+
+            <a
+              href="https://www.newspim.com/news/view/20260825000850"
+              target="_blank"
+              rel="noopener"
+              className="article-card"
+            >
+              <div className="activity-title">
+                <span>
+                  송석준 의원, '농업 조세특례 3년 연장' 법안 대표발의...
+                  2029년 말일까지 (2026.08.25. 보도)
+                </span>
+              </div>
+            </a>
+
+            <a
+              href="https://www.gukjenews.com/news/articleView.html?idxno=3664370"
+              target="_blank"
+              rel="noopener"
+              className="article-card"
+            >
+              <div className="activity-title">
+                <span>
+                  송석준 의원, 이천 역세권 개발 위해 국토부 설득 나서
+                  (2026.08.13. 보도)
+                </span>
+              </div>
+            </a>
+
+            <a
+              href="https://www.m-joongang.com/news/articleView.html?idxno=402882"
+              target="_blank"
+              rel="noopener"
+              className="article-card"
+            >
+              <div className="activity-title">
+                <span>
+                  국민의힘 송석준 '소상공인 재기 지원법' 발의 (2026.08.06.
                   보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://n.news.naver.com/mnews/article/449/0000354062?sid=100"
+              href="https://www.newsworker.co.kr/news/articleView.html?idxno=440977"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 국회의원, 외통위원장 선출 소감 (2026.07.23. 보도)
+                  송석준 의원, 두 차례 무산 위기 넘긴 장호원 공공임대… 620가구
+                  11월 입주 (2026.08.12. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.incheonilbo.com/news/articleView.html?idxno=1326914"
+              href="https://www.suwonilbo.kr/news/articleView.html?idxno=317699"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 의원 ”이천 부발~잠실역 3303번 광역버스 개통…교통편의성
-                  개선 기대“ (2026.07.08. 보도)
+                  송석준 의원, "이천시 학생통학 순환버스 '통학이' 신규 노선
+                  확대" (2026.08.25. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.newspim.com/news/view/20260716001168"
+              href="https://n.news.naver.com/mnews/article/003/0014151669?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 "부동산 근본 해법은 금융·세제 규제 아닌 과감한 공급
-                  확대" (2026.07.18. 보도)
+                  송석준 외통위원장 "네팔 필요한 지원 신속히 이뤄지도록 노력"
+                  (2026.08.27. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.joongboo.com/news/articleView.html?idxno=363731469"
+              href="https://n.news.naver.com/mnews/article/666/0000119431?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  제대로 된 선거개혁으로 국민들의 참정권 보장해야 (2026.07.15.
-                  보도)
-                  <br />
-                  (2026.06.23. 보도)
+                  송석준 의원, 국힘 이천시당협 부위원장단 국회 초청 간담회
+                  개최 (2026.08.17. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.newsworker.co.kr/news/articleView.html?idxno=434978"
+              href="https://n.news.naver.com/mnews/article/629/0000524426?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 의원, 마장중 인조잔디 운동장 준공… 교육부 특교금
-                  6억5천만원 투입 (2026.07.07. 보도)
+                  송석준, 日대사 만나 "상생·조화로 양국이 함께 발전해 나갈
+                  것" (2026.08.13. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://n.news.naver.com/mnews/article/018/0006330223?sid=100"
+              href="https://www.news2day.co.kr/article/20260813500306"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  "교통정리 중 부상·사망 시 보상"... 송석준, 모범운전자 보호
-                  강화법 발의 (2026.07.14. 보도)
+                  송석준 외통위원장, 뉴질랜드와 경제·안보 협력 확대...인프라
+                  시장에 韓기업 참여 모색 (2026.08.13. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://n.news.naver.com/mnews/article/277/0005790013?sid=101"
+              href="https://www.enewstoday.co.kr/news/articleView.html?idxno=2461868"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  [인터뷰] "국가 전략산업 뒷받침 위해서라도 인프라 컨트롤타워
-                  만들어야"[인프라, 건설에서 교체로]
+                  외통위원장, 태국 대사 면담···'AI·방산' 협력 범위 확대 등
+                  논의 (2026.08.21. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8611518&ref=A"
+              href="https://www.newspim.com/news/view/20260826001083"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  [사사건건] 대통령 업무보고에도 등장한 ‘삼전닉스’ 레버리지
-                  ETF…해법은? (2026.07.15. 보도)
+                  송석준 외통위원장, 주한에콰도르대사 면담…"SECA로 협력 확대
+                  기대" (2026.08.26. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.newspim.com/news/view/20260716001171"
+              href="https://www.kgnews.co.kr/news/article.html?no=906314"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 "지방 미분양 심각... '지역별 차등화'로 지방경제 살려야"
-                  (2026.07.18. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://www.newspim.com/news/view/20260720000187"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 의원, 종합특검 연장 철회 촉구..."특검에 갇힌 2년 민생
-                  초토화" (2026.07.20. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://www.kyeongin.com/article/1767707"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 외통·국토위, 김성원 산자위원장 후보로 추천 (2026.07.22.
-                  보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://n.news.naver.com/mnews/article/449/0000354062?sid=100"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 발언에 국회 여야 모두 빵터졌다 (2026.07.23. 보도)
+                  송석준, 국가인프라 관리 정책협의 위해 호주·뉴질랜드 방문
+                  (2026.08.03. 보도)
                 </span>
               </div>
             </a>
