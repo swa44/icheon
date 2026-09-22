@@ -211,183 +211,85 @@ export default function SongTwo() {
           </p>
           <div className="news-list" style={{ marginBottom: "50px" }}>
             <a
-              href="https://www.kmaeil.com/news/articleView.html?idxno=649449"
+              href="https://n.news.naver.com/mnews/article/666/0000124363?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  이천시 송석준 의원, 국지도 70호선 이천‧백사~여주‧흥천 확장공사
-                  착공 가시화 (2026.08.25. 보도)
+                  송석준 의원 등 국회의원 16명 "묻지 마 농지 규제 즉각
+                  중단하라" (2026.09.21. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.newspim.com/news/view/20260825000850"
+              href="https://www.dampannews.com/news/articleView.html?idxno=11374"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 의원, '농업 조세특례 3년 연장' 법안 대표발의...
-                  2029년 말일까지 (2026.08.25. 보도)
+                  표류하던 성남~장호원 6공구 되살린 송석준… "부분 개통 등 공기
+                  단축 검토" (2026.09.18. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.gukjenews.com/news/articleView.html?idxno=3664370"
+              href="https://n.news.naver.com/mnews/article/629/0000534516?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 의원, 이천 역세권 개발 위해 국토부 설득 나서
-                  (2026.08.13. 보도)
+                  송석준 외통위원장, 英대사 만나 "굳건한 연대가 새 협력체계
+                  밑거름" (2026.09.16. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.m-joongang.com/news/articleView.html?idxno=402882"
+              href="https://n.news.naver.com/mnews/article/666/0000122498?sid=102"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  국민의힘 송석준 '소상공인 재기 지원법' 발의 (2026.08.06.
-                  보도)
+                  송석준 국회의원, 장애인 배우자 초청 소득요건 완화 법안
+                  대표발의 (2026.09.08. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.newsworker.co.kr/news/articleView.html?idxno=440977"
+              href="https://n.news.naver.com/mnews/article/018/0006362633?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 의원, 두 차례 무산 위기 넘긴 장호원 공공임대… 620가구
-                  11월 입주 (2026.08.12. 보도)
+                  국회 외통위, 네팔 홍수 대응 2차 점검…"수색 총력"
+                  (2026.09.02. 보도)
                 </span>
               </div>
             </a>
 
             <a
-              href="https://www.suwonilbo.kr/news/articleView.html?idxno=317699"
+              href="https://n.news.naver.com/mnews/article/025/0003550492?sid=100"
               target="_blank"
               rel="noopener"
               className="article-card"
             >
               <div className="activity-title">
                 <span>
-                  송석준 의원, "이천시 학생통학 순환버스 '통학이' 신규 노선
-                  확대" (2026.08.25. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://n.news.naver.com/mnews/article/003/0014151669?sid=100"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 외통위원장 "네팔 필요한 지원 신속히 이뤄지도록 노력"
-                  (2026.08.27. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://n.news.naver.com/mnews/article/666/0000119431?sid=100"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 의원, 국힘 이천시당협 부위원장단 국회 초청 간담회
-                  개최 (2026.08.17. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://n.news.naver.com/mnews/article/629/0000524426?sid=100"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준, 日대사 만나 "상생·조화로 양국이 함께 발전해 나갈
-                  것" (2026.08.13. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://www.news2day.co.kr/article/20260813500306"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 외통위원장, 뉴질랜드와 경제·안보 협력 확대...인프라
-                  시장에 韓기업 참여 모색 (2026.08.13. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://www.enewstoday.co.kr/news/articleView.html?idxno=2461868"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  외통위원장, 태국 대사 면담···'AI·방산' 협력 범위 확대 등
-                  논의 (2026.08.21. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://www.newspim.com/news/view/20260826001083"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준 외통위원장, 주한에콰도르대사 면담…"SECA로 협력 확대
-                  기대" (2026.08.26. 보도)
-                </span>
-              </div>
-            </a>
-
-            <a
-              href="https://www.kgnews.co.kr/news/article.html?no=906314"
-              target="_blank"
-              rel="noopener"
-              className="article-card"
-            >
-              <div className="activity-title">
-                <span>
-                  송석준, 국가인프라 관리 정책협의 위해 호주·뉴질랜드 방문
-                  (2026.08.03. 보도)
+                  [단독]'술벌레''문전결속'...'오빠' 금지했던 北의 독특한 말들
+                  (2026.09.10. 보도)
                 </span>
               </div>
             </a>

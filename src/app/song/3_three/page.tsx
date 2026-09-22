@@ -137,119 +137,95 @@ export default function SongThree() {
 
         <div className="content-section" style={{ marginBottom: "50px" }}>
           <VideoPlayer
-            videoId="vmxBJB7ihqY"
+            videoId="CyIV3CwbS3k"
             title={
               <>
-                <span className="badge">주거</span>
-                <span>폐버스 아닌 진짜 집, 장호원 LH 임대아파트</span>
+                <span className="badge">도로</span>
+                <span>성남~장호원 6공구 개통까지 책임진다!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="77zUH05H-Wo"
+            videoId="CUe357wXWpg"
             title={
               <>
-                <span className="badge">교통현안</span>
-                <span>국지도 70호선(백사~흥천) 공사 발주로 공사 가시화</span>
+                <span className="badge">축제홍보</span>
+                <span>촬영 중 낮게 나는 비행기 발견!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="avwDDCAFNjM"
+            videoId="i2E6BsUaFmg"
             title={
               <>
-                <span className="badge">법안발의</span>
-                <span>벼랑 끝 소상공인, 국가가 도와야!</span>
+                <span className="badge">지역행사</span>
+                <span>사회복지의날 기념식에 다녀왔습니다!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="veGzf_weC_k"
+            videoId="uB2_WbvtM0U"
             title={
               <>
                 <span className="badge">외통위</span>
-                <span>후반기 국회 외교통일위원회 첫 회의를 열었습니다!</span>
+                <span>네팔 대홍수, 우리 국민의 무사 귀환을 기원합니다.</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="7EOJlO70Wro"
+            videoId="hfeN3BUQp24"
             title={
               <>
-                <span className="badge">외통위</span>
+                <span className="badge">부동산정책</span>
                 <span>
-                  당사자들도 반대하는 용어 교체? '북향민' 강요가 곧 차별
+                  이념에 갇힌 부동산정책으로 국민들 괴롭히는 이재명 정부
                 </span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="r65yqu8Kbj4"
+            videoId="GoXkqWp7RDA"
             title={
               <>
-                <span className="badge">국회초청</span>
+                <span className="badge">일요진단</span>
                 <span>
-                  국민의힘 이천시당협 부위원장단 국회 초청 간담회 진행했습니다!
+                  대법관 증원에 재제청 압박까지,대통령 입맛대로 사법부 장악?
                 </span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="alBQToSOkG0"
+            videoId="NUpAkkzzJ3Y"
             title={
               <>
-                <span className="badge">외통위</span>
-                <span>
-                  한반도 평화의 페이스 메이커? 대책 없는 트러블 메이커!
-                </span>
+                <span className="badge">외교부</span>
+                <span>네팔 대홍수 대응상황 2차 점검 회의</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="xV5wUPgt_Rs"
+            videoId="n-7i7Hd11I4"
             title={
               <>
-                <span className="badge">이천시당협</span>
-                <span>국민의힘 이천당협 전열 재정비 완료, 민생 속으로!</span>
+                <span className="badge">지역행사</span>
+                <span>이천시 새마을 가족 한마음 체육대회 다녀왔습니다!</span>
               </>
             }
           />
 
           <VideoPlayer
-            videoId="ESvD3X8wuSc"
+            videoId="urEr7Br5WwU"
             title={
               <>
-                <span className="badge">외통위</span>
-                <span>역할 바꿔 재회</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="mwyD2YomHUU"
-            title={
-              <>
-                <span className="badge">송석준의 계획</span>
-                <span>보여줄게 완전히 달라진 나</span>
-              </>
-            }
-          />
-
-          <VideoPlayer
-            videoId="kLh8D3N_PuQ"
-            title={
-              <>
-                <span className="badge">국토인프라</span>
-                <span>
-                  국가 인프라 안전과 미래경쟁력, 꼼꼼하게 담아오겠습니다!
-                </span>
+                <span className="badge">의료</span>
+                <span>경기도 재정 위기 속에도 이천병원은 튼튼합니다!</span>
               </>
             }
           />
