@@ -2,6 +2,7 @@
 
 import { useState, useRef } from "react";
 import Image from "next/image";
+import { SongContentAdmin } from "@/components/song/SongContentAdmin";
 // UUID 생성 (이미지 파일명 중복 방지)
 const generateUUID = () => {
   return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, function (c) {
@@ -14,7 +15,7 @@ const generateUUID = () => {
 export default function AdminPage() {
   const [isAdmin, setIsAdmin] = useState(false);
   const [password, setPassword] = useState("");
-  const [activeTab, setActiveTab] = useState<"posts" | "suggestions">("posts");
+  const [activeTab, setActiveTab] = useState<"posts" | "reports" | "videos" | "suggestions">("posts");
 
   // 게시글 상태
   const [posts, setPosts] = useState<any[]>([]);
@@ -143,26 +144,28 @@ export default function AdminPage() {
   };
 
   const convertToWebP = (file: File): Promise<Blob> => {
-    return new Promise((resolve) => {
+    return new Promise((resolve, reject) => {
       const img = new window.Image();
       const url = URL.createObjectURL(file);
       img.onload = () => {
         const canvas = document.createElement("canvas");
-        canvas.width = img.naturalWidth;
-        canvas.height = img.naturalHeight;
-        canvas.getContext("2d")!.drawImage(img, 0, 0);
+        const width = Math.min(800, img.naturalWidth);
+        canvas.width = width;
+        canvas.height = Math.max(1, Math.round((img.naturalHeight * width) / img.naturalWidth));
+        canvas.getContext("2d")!.drawImage(img, 0, 0, canvas.width, canvas.height);
         canvas.toBlob(
           (blob) => {
             URL.revokeObjectURL(url);
-            resolve(blob ?? file);
+            if (blob) resolve(blob);
+            else reject(new Error("WebP 변환에 실패했습니다."));
           },
           "image/webp",
-          0.85,
+          0.82,
         );
       };
       img.onerror = () => {
         URL.revokeObjectURL(url);
-        resolve(file);
+        reject(new Error("이미지를 읽지 못했습니다."));
       };
       img.src = url;
     });
@@ -321,7 +324,7 @@ export default function AdminPage() {
         <h1 className="text-3xl font-bold mb-8 text-gray-800">관리자 페이지</h1>
 
         {/* 탭 네비게이션 */}
-        <div className="flex mb-8 border-b border-gray-200">
+        <div className="flex flex-wrap mb-8 border-b border-gray-200">
           <button
             onClick={() => setActiveTab("posts")}
             className={`px-6 py-3 font-bold text-lg border-b-2 transition-colors ${
@@ -341,6 +344,26 @@ export default function AdminPage() {
             }`}
           >
             건의함 ({suggestions.length})
+          </button>
+          <button
+            onClick={() => setActiveTab("reports")}
+            className={`px-6 py-3 font-bold text-lg border-b-2 transition-colors ${
+              activeTab === "reports"
+                ? "border-[#e61e2b] text-[#e61e2b]"
+                : "border-transparent text-gray-500 hover:text-gray-700"
+            }`}
+          >
+            의정보고
+          </button>
+          <button
+            onClick={() => setActiveTab("videos")}
+            className={`px-6 py-3 font-bold text-lg border-b-2 transition-colors ${
+              activeTab === "videos"
+                ? "border-[#e61e2b] text-[#e61e2b]"
+                : "border-transparent text-gray-500 hover:text-gray-700"
+            }`}
+          >
+            영상보기
           </button>
         </div>
 
@@ -613,6 +636,9 @@ export default function AdminPage() {
             </div>
           </div>
         )}
+
+        {activeTab === "reports" && <SongContentAdmin section="reports" />}
+        {activeTab === "videos" && <SongContentAdmin section="videos" />}
       </div>
     </div>
   );
