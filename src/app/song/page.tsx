@@ -26,8 +26,40 @@ export default function SongHome() {
   return (
     <div className="h-full">
       <main>
+        {/* 온라인 당원가입 배너 */}
+        <div className="px-[5%] mt-8 mb-6">
+          <a
+            href="https://ondang.peoplepowerparty.kr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="국민의힘 온라인 당원가입 (새 창)"
+            className="flex items-center justify-between text-white p-1 rounded-[30px] shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98] group no-underline"
+            style={{
+              backgroundImage:
+                "linear-gradient(to right, #c8102e, #e61e2b)",
+              backgroundColor: "#e61e2b",
+              textDecoration: "none",
+            }}
+          >
+            <div className="flex items-center gap-4">
+              <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center text-2xl group-hover:rotate-12 transition-transform ml-4 shrink-0">
+                <i className="fas fa-user-plus"></i>
+              </div>
+              <div className="flex flex-col justify-center mt-3 break-keep">
+                <h4 className="text-lg sm:text-xl text-white font-extrabold mb-0.5">
+                  함께해 주세요! 온라인 당원가입
+                </h4>
+                <p className="text-white font-normal text-xs sm:text-sm">
+                  국민의힘 공식 입당 페이지로 이동합니다
+                </p>
+              </div>
+            </div>
+            <i className="fas fa-chevron-right text-white text-xl mr-6 shrink-0"></i>
+          </a>
+        </div>
+
         {/* 블로그/SNS 스타일 최근 소식 (API 연동) */}
-        <div className="px-4 mb-8 mt-12 pb-8 border-b-[8px] border-[#f4f4f4]">
+        <div className="px-4 mb-8 mt-4 pb-8 border-b-[8px] border-[#f4f4f4]">
           <div className="flex justify-between items-center mb-4">
             <h2 className="text-xl font-bold text-gray-900 flex items-center gap-2">
               <span className="w-1.5 h-6 bg-[#e61e2b] rounded-full inline-block"></span>
