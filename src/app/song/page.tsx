@@ -58,6 +58,16 @@ export default function SongHome() {
           </a>
         </div>
 
+        {/* 국회의원 송석준 후원회 배너 */}
+        <div className="hero-section mb-6">
+          <img
+            src="/song/assets/support.jpg"
+            alt="국회의원 송석준 후원회"
+            width="100%"
+            loading="eager"
+          />
+        </div>
+
         {/* 블로그/SNS 스타일 최근 소식 (API 연동) */}
         <div className="px-4 mb-8 mt-4 pb-8 border-b-[8px] border-[#f4f4f4]">
           <div className="flex justify-between items-center mb-4">
