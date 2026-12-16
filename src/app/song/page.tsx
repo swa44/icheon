@@ -26,8 +26,38 @@ export default function SongHome() {
   return (
     <div className="h-full">
       <main>
+        {/* 대법원장 탄핵반대 서명운동 배너 */}
+        <div className="px-[5%] mt-6 mb-3">
+          <Link
+            href="/song/petition"
+            aria-label="대법원장 탄핵반대 서명운동 참여하기"
+            className="flex items-center justify-between text-white p-1 rounded-[30px] shadow-xl transition-all hover:scale-[1.02] active:scale-[0.98] group no-underline"
+            style={{
+              backgroundImage:
+                "linear-gradient(to right, #181c28, #3d121d)",
+              backgroundColor: "#181c28",
+              textDecoration: "none",
+            }}
+          >
+            <div className="flex items-center gap-4">
+              <div className="w-14 h-14 bg-[#e61e2b]/90 rounded-2xl flex items-center justify-center text-2xl group-hover:rotate-12 transition-transform ml-4 shrink-0 shadow-md">
+                <i className="fas fa-file-signature"></i>
+              </div>
+              <div className="flex flex-col justify-center mt-3 break-keep">
+                <h4 className="text-lg sm:text-xl text-white font-extrabold mb-0.5">
+                  대법원장 탄핵반대 서명운동
+                </h4>
+                <p className="text-white/85 font-normal text-xs sm:text-sm">
+                  모바일로 간편하게 자필 서명에 동참해 주세요
+                </p>
+              </div>
+            </div>
+            <i className="fas fa-chevron-right text-white text-xl mr-6 shrink-0"></i>
+          </Link>
+        </div>
+
         {/* 온라인 당원가입 배너 */}
-        <div className="px-[5%] mt-8 mb-6">
+        <div className="px-[5%] mt-3 mb-6">
           <a
             href="https://ondang.peoplepowerparty.kr/"
             target="_blank"

@@ -3,6 +3,7 @@
 import { useState, useRef } from "react";
 import Image from "next/image";
 import { SongContentAdmin } from "@/components/song/SongContentAdmin";
+import { SongPetitionAdmin } from "@/components/song/SongPetitionAdmin";
 // UUID 생성 (이미지 파일명 중복 방지)
 const generateUUID = () => {
   return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, function (c) {
@@ -15,7 +16,9 @@ const generateUUID = () => {
 export default function AdminPage() {
   const [isAdmin, setIsAdmin] = useState(false);
   const [password, setPassword] = useState("");
-  const [activeTab, setActiveTab] = useState<"posts" | "reports" | "videos" | "suggestions">("posts");
+  const [activeTab, setActiveTab] = useState<
+    "posts" | "reports" | "videos" | "suggestions" | "petitions"
+  >("posts");
 
   // 게시글 상태
   const [posts, setPosts] = useState<any[]>([]);
@@ -365,6 +368,16 @@ export default function AdminPage() {
           >
             영상보기
           </button>
+          <button
+            onClick={() => setActiveTab("petitions")}
+            className={`px-6 py-3 font-bold text-lg border-b-2 transition-colors ${
+              activeTab === "petitions"
+                ? "border-[#e61e2b] text-[#e61e2b]"
+                : "border-transparent text-gray-500 hover:text-gray-700"
+            }`}
+          >
+            탄핵반대 서명
+          </button>
         </div>
 
         {activeTab === "posts" && (
@@ -639,6 +652,7 @@ export default function AdminPage() {
 
         {activeTab === "reports" && <SongContentAdmin section="reports" />}
         {activeTab === "videos" && <SongContentAdmin section="videos" />}
+        {activeTab === "petitions" && <SongPetitionAdmin />}
       </div>
     </div>
   );
