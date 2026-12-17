@@ -8,6 +8,11 @@ interface SignaturePadModalProps {
   onConfirm: (dataUrl: string) => void;
 }
 
+interface Point {
+  x: number;
+  y: number;
+}
+
 export default function SignaturePadModal({
   isOpen,
   onClose,
@@ -17,7 +22,20 @@ export default function SignaturePadModal({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const isDrawingRef = useRef(false);
   const strokePointsRef = useRef(0);
+  // 획은 처음 열린 화면 크기(base) 좌표로 보관하고, 화면 회전 시 view로 변환해 다시 그린다
+  const strokesRef = useRef<Point[][]>([]);
+  const baseSizeRef = useRef<{ w: number; h: number } | null>(null);
+  const viewRef = useRef({ scale: 1, x: 0, y: 0 });
   const [hasDrawn, setHasDrawn] = useState(false);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen, onClose]);
 
   // 모달 열릴 때 배경 스크롤 잠금 및 캔버스 초기화
   useEffect(() => {
@@ -26,6 +44,9 @@ export default function SignaturePadModal({
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     strokePointsRef.current = 0;
+    strokesRef.current = [];
+    baseSizeRef.current = null;
+    isDrawingRef.current = false;
     setHasDrawn(false);
 
     const setupCanvas = () => {
@@ -47,6 +68,45 @@ export default function SignaturePadModal({
       ctx.lineJoin = "round";
       ctx.lineWidth = 3.5;
       ctx.strokeStyle = "#111827";
+
+      // 기존 획이 모두 보이도록 새 화면 크기에 맞춰 복원
+      isDrawingRef.current = false;
+      const base = (baseSizeRef.current ??= { w: rect.width, h: rect.height });
+      let left = 0;
+      let top = 0;
+      let right = base.w;
+      let bottom = base.h;
+      for (const { x, y } of strokesRef.current.flat()) {
+        left = Math.min(left, x - 16);
+        top = Math.min(top, y - 16);
+        right = Math.max(right, x + 16);
+        bottom = Math.max(bottom, y + 16);
+      }
+      const scale = Math.min(
+        rect.width / (right - left),
+        rect.height / (bottom - top),
+      );
+      const view = {
+        scale,
+        x: (rect.width - (right - left) * scale) / 2 - left * scale,
+        y: (rect.height - (bottom - top) * scale) / 2 - top * scale,
+      };
+      viewRef.current = view;
+
+      for (const stroke of strokesRef.current) {
+        ctx.beginPath();
+        stroke.forEach((p, i) => {
+          const x = p.x * scale + view.x;
+          const y = p.y * scale + view.y;
+          if (i === 0) {
+            ctx.moveTo(x, y);
+            ctx.lineTo(x + 0.1, y + 0.1);
+          } else {
+            ctx.lineTo(x, y);
+          }
+        });
+        ctx.stroke();
+      }
     };
 
     // 레이아웃 안정화 후 캔버스 크기 설정
@@ -71,6 +131,11 @@ export default function SignaturePadModal({
     };
   };
 
+  const toBasePoint = ({ x, y }: Point): Point => {
+    const view = viewRef.current;
+    return { x: (x - view.x) / view.scale, y: (y - view.y) / view.scale };
+  };
+
   const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
     e.preventDefault();
     const canvas = canvasRef.current;
@@ -80,6 +145,7 @@ export default function SignaturePadModal({
     canvas.setPointerCapture(e.pointerId);
     const { x, y } = getPoint(e);
     isDrawingRef.current = true;
+    strokesRef.current.push([toBasePoint({ x, y })]);
     ctx.beginPath();
     ctx.moveTo(x, y);
     ctx.lineTo(x + 0.1, y + 0.1);
@@ -99,6 +165,7 @@ export default function SignaturePadModal({
     const { x, y } = getPoint(e);
     ctx.lineTo(x, y);
     ctx.stroke();
+    strokesRef.current.at(-1)?.push(toBasePoint({ x, y }));
     strokePointsRef.current += 1;
     if (!hasDrawn && strokePointsRef.current >= 5) {
       setHasDrawn(true);
@@ -123,6 +190,7 @@ export default function SignaturePadModal({
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.restore();
+    strokesRef.current = [];
     strokePointsRef.current = 0;
     setHasDrawn(false);
   };
@@ -209,12 +277,12 @@ export default function SignaturePadModal({
       aria-label="자필 서명 입력"
     >
       {/* 상단 바 */}
-      <div className="flex items-center justify-between px-5 py-4 border-b border-gray-200 bg-white shrink-0">
+      <div className="flex items-center justify-between px-[20px] py-[16px] border-b border-gray-200 bg-white shrink-0">
         <div>
           <h2 className="text-lg font-extrabold text-gray-900 m-0">
             자필 서명
           </h2>
-          <p className="text-xs text-gray-500 mt-0.5 mb-0">
+          <p className="text-sm text-gray-600 mt-0.5 mb-0">
             손가락 또는 펜으로 화면에 직접 서명해 주세요
           </p>
         </div>
@@ -222,7 +290,7 @@ export default function SignaturePadModal({
           type="button"
           onClick={onClose}
           aria-label="닫기"
-          className="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center hover:bg-gray-200 transition-colors border-0"
+          className="w-11 h-11 shrink-0 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center hover:bg-gray-200 transition-colors border-0"
         >
           <i className="fas fa-times text-lg"></i>
         </button>
@@ -236,7 +304,7 @@ export default function SignaturePadModal({
         {!hasDrawn && (
           <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-gray-300 px-6 text-center">
             <i className="fas fa-signature text-5xl mb-3"></i>
-            <p className="text-base font-semibold text-gray-400 m-0">
+            <p className="text-lg font-semibold text-gray-600 m-0">
               여기에 본인 성함을 서명해 주세요
             </p>
           </div>
@@ -256,11 +324,11 @@ export default function SignaturePadModal({
       </div>
 
       {/* 하단 버튼 바 */}
-      <div className="flex gap-3 p-4 bg-white border-t border-gray-200 shrink-0 pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="flex gap-[12px] px-[16px] pt-[16px] bg-white border-t border-gray-200 shrink-0 pb-[max(1rem,env(safe-area-inset-bottom))]">
         <button
           type="button"
           onClick={handleClear}
-          className="px-5 py-3.5 rounded-xl font-bold text-gray-700 bg-gray-100 hover:bg-gray-200 transition-colors border-0 flex items-center justify-center gap-2"
+          className="px-[20px] py-3.5 rounded-xl font-bold text-gray-700 bg-gray-100 hover:bg-gray-200 transition-colors border-0 flex items-center justify-center gap-2"
         >
           <i className="fas fa-eraser"></i>
           다시 쓰기

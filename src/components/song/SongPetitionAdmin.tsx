@@ -15,12 +15,16 @@ interface PetitionItem {
   created_at: string;
 }
 
+const DELETE_ALL_PHRASE = "전체 삭제";
+
 export function SongPetitionAdmin() {
   const [petitions, setPetitions] = useState<PetitionItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [downloadingXlsx, setDownloadingXlsx] = useState(false);
   const [downloadingZip, setDownloadingZip] = useState(false);
+  const [deleteAllText, setDeleteAllText] = useState("");
+  const [deletingAll, setDeletingAll] = useState(false);
 
   const fetchPetitions = async () => {
     setLoading(true);
@@ -202,14 +206,11 @@ export function SongPetitionAdmin() {
     }
   };
 
-  const handleDeleteAll = async () => {
-    if (
-      !confirm(
-        "정말로 모든 서명 데이터와 서명 이미지를 삭제하시겠습니까?\n이 작업은 되돌릴 수 없습니다.",
-      )
-    )
-      return;
+  const handleDeleteAll = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (deleteAllText.trim() !== DELETE_ALL_PHRASE || deletingAll) return;
 
+    setDeletingAll(true);
     try {
       const res = await fetch("/api/song-petition", {
         method: "DELETE",
@@ -217,10 +218,13 @@ export function SongPetitionAdmin() {
         body: JSON.stringify({ deleteAll: true }),
       });
       if (!res.ok) throw new Error("전체 삭제 실패");
+      setDeleteAllText("");
       alert("모든 서명이 삭제되었습니다.");
       fetchPetitions();
     } catch {
       alert("삭제 중 오류가 발생했습니다.");
+    } finally {
+      setDeletingAll(false);
     }
   };
 
@@ -267,13 +271,6 @@ export function SongPetitionAdmin() {
               className={`fas ${downloadingZip ? "fa-spinner fa-spin" : "fa-file-zipper"}`}
             ></i>
             {downloadingZip ? "압축 중..." : "서명 이미지 ZIP"}
-          </button>
-          <button
-            type="button"
-            onClick={handleDeleteAll}
-            className="bg-red-600 text-white px-4 py-2 rounded-lg font-bold hover:bg-red-700 flex items-center gap-2 text-sm border-0"
-          >
-            <i className="fas fa-trash"></i> 전체 삭제
           </button>
         </div>
       </div>
@@ -357,6 +354,47 @@ export function SongPetitionAdmin() {
             </div>
           ))}
         </div>
+      )}
+
+      {/* 전체 삭제: 실수 방지를 위해 목록 아래에 분리하고 문구 입력을 요구 */}
+      {!loading && petitions.length > 0 && (
+        <form
+          onSubmit={handleDeleteAll}
+          className="mt-12 bg-white p-[20px] rounded-xl border-[1px] border-red-200"
+        >
+          <h3 className="text-base font-extrabold text-gray-900 m-0">
+            전체 서명 삭제
+          </h3>
+          <p
+            id="delete-all-hint"
+            className="text-sm text-gray-600 mt-1 mb-[12px] break-keep"
+          >
+            서명 {petitions.length}건과 서명 이미지를 모두 삭제하며 되돌릴 수
+            없습니다. 계속하려면 &lsquo;{DELETE_ALL_PHRASE}&rsquo;를 입력해
+            주세요.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <input
+              type="text"
+              value={deleteAllText}
+              onChange={(e) => setDeleteAllText(e.target.value)}
+              placeholder={DELETE_ALL_PHRASE}
+              aria-label="전체 삭제 확인 문구"
+              aria-describedby="delete-all-hint"
+              autoComplete="off"
+              className="w-full sm:w-64 border-[1px] border-gray-400 rounded-lg px-3.5 py-2 text-base focus:outline-none focus:border-red-600"
+            />
+            <button
+              type="submit"
+              disabled={
+                deleteAllText.trim() !== DELETE_ALL_PHRASE || deletingAll
+              }
+              className="bg-red-600 text-white px-[16px] py-2 rounded-lg font-bold text-sm border-0 hover:bg-red-700 disabled:bg-gray-200 disabled:text-gray-500 disabled:cursor-not-allowed"
+            >
+              {deletingAll ? "삭제 중..." : "모두 삭제"}
+            </button>
+          </div>
+        </form>
       )}
     </div>
   );
